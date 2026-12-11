@@ -1,0 +1,9 @@
+{
+  "schema": "synth.project/v1",
+  "name": "anatomyAtlas-fibula-right",
+  "domain": "anatomy",
+  "fiction": false,
+  "quality_profile": "exhibit",
+  "entry_source": "source/fibula_right.vibe",
+  "manifest": "manifest.q42.yaml"
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "fibula_bone",
+  "tissue_profile": "skeletal",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.732,
+      0.6807,
+      0.5867
+    ],
+    "p10_srgb": [
+      0.5529,
+      0.4902,
+      0.3882
+    ],
+    "p90_srgb": [
+      0.8863,
+      0.851,
+      0.7725
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.1622,
+    "deoxyhemoglobin_fraction": 0.0237,
+    "bilirubin_biliverdin_fraction": 0.0427,
+    "hydroxyapatite_mineral_fraction": 0.6269,
+    "melanin_lipofuscin_fraction": 0.0938,
+    "water_collagen_scattering_fraction": 0.4045
+  },
+  "optical_ior": 1.56,
+  "subsurface_mean_free_path_mm": 0.85
+}
